@@ -86,7 +86,7 @@ void Dogm::clrBox(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)
   * Arguments
     * `x1,y1`: Lower left edge
     * `x2,y2`: Upper right edge
-  * See also: [clrVLine](cpp#clrVLine.md), [setBox](cpp#setBox.md), [xorBox](cpp#xorBox)
+  * See also: [clrVLine](cpp#clrvline), [setBox](cpp#setbox), [xorBox](cpp#xorbox)
 
 ## clrHLine
 > Clear all pixel along the horizontal line from `(x1,y)` to `(x2,y)`. Condition: `x1<=x2`.
