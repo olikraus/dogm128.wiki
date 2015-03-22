@@ -18,7 +18,7 @@ The schematic uses 47 ohm resitors for the backlight. The actual value depends o
 
 ![http://wiki.dogm128.googlecode.com/hg/dogm_sch_100.jpg](http://wiki.dogm128.googlecode.com/hg/dogm_sch_100.jpg)
 
-![https://github.com/olikraus/dogm128/raw/master/wiki/dogm_sch_100.jpg](https://github.com/olikraus/dogm128/raw/master/wiki/dogm_sch_100.jpg)
+![dogm_sch_100.jpg](dogm_sch_100.jpg)
 
 # 3.3 Volt Supply with 5 Volt for the Background LED
 
