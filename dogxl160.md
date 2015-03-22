@@ -23,7 +23,7 @@ For the DOGXL160 display, two different modes are available (See also the <a hre
 
 </td><td>
 
-<img src='http://wiki.dogm128.googlecode.com/hg/dogxl160_gr_test.jpg' />
+<img src='dogxl160_gr_test.jpg' />
 
 
 </td></tr></table>
@@ -51,7 +51,7 @@ http://schmelle2.de/wp/arduino/shields/dogxl160-shield
 
 
 
-![http://wiki.dogm128.googlecode.com/hg/dogxl160_shield_sch.jpg](http://wiki.dogm128.googlecode.com/hg/dogxl160_shield_sch.jpg)
+![dogxl160_shield_sch.jpg](dogxl160_shield_sch.jpg)
 
 # Links
 

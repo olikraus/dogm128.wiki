@@ -11,7 +11,7 @@ The ATMEGA88 is flashed through the 6-pin ISP connector. `R5` is required
 to protect the DOGM132 hardware during the flash procedure. The values of `R1`
 and `R2` are valid for the red backlight.
 
-![http://wiki.dogm128.googlecode.com/hg/dogm132_atmega88_sch.jpg](http://wiki.dogm128.googlecode.com/hg/dogm132_atmega88_sch.jpg)
+![dogm132_atmega88_sch.jpg](dogm132_atmega88_sch.jpg)
 
 # Links
 

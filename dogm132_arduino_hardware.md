@@ -4,7 +4,7 @@
 
 The current init sequence for the DOGS132 graphics module assumes a hardware configuration as shown in the following schematic:
 
-![http://wiki.dogm128.googlecode.com/hg/dogm132_arduino_sch.jpg](http://wiki.dogm128.googlecode.com/hg/dogm132_arduino_sch.jpg)
+![dogm132_arduino_sch.jpg](dogm132_arduino_sch.jpg)
 
 # Links
 

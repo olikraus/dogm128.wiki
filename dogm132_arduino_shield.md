@@ -49,9 +49,9 @@ Eagle schematic and board files are provided under the terms of the
 None at the moment
 
 # Pictures
-![http://wiki.dogm128.googlecode.com/hg/ps/DOGM132/DOGM132-PCB.jpg](http://wiki.dogm128.googlecode.com/hg/ps/DOGM132/DOGM132-PCB.jpg)
-![http://wiki.dogm128.googlecode.com/hg/ps/DOGM132/DOGM132-Natural.jpg](http://wiki.dogm128.googlecode.com/hg/ps/DOGM132/DOGM132-Natural.jpg)
-![http://wiki.dogm128.googlecode.com/hg/ps/DOGM132/DOGM132_Action.jpg](http://wiki.dogm128.googlecode.com/hg/ps/DOGM132/DOGM132_Action.jpg)
+![ps/DOGM132/DOGM132-PCB.jpg](ps/DOGM132/DOGM132-PCB.jpg)
+![ps/DOGM132/DOGM132-Natural.jpg](ps/DOGM132/DOGM132-Natural.jpg)
+![ps/DOGM132/DOGM132_Action.jpg](ps/DOGM132/DOGM132_Action.jpg)
 
 # Video
 [Here](http://schmelle2.de/wp/arduino/shields/dogm132-shield) you'll find two videos to see the DOGM132-Shield in action... Have fun.

@@ -52,4 +52,4 @@ none at the moment
 # Pictures
 The pictures are from a prototype and not identcal with the Eagle schematic and board files.
 
-![http://wiki.dogm128.googlecode.com/hg/ps/DOGM128/DOGM128-PCB.jpg](http://wiki.dogm128.googlecode.com/hg/ps/DOGM128/DOGM128-PCB.jpg) ![http://wiki.dogm128.googlecode.com/hg/ps/DOGM128/DOGM128_Action.jpg](http://wiki.dogm128.googlecode.com/hg/ps/DOGM128/DOGM128_Action.jpg)
+![ps/DOGM128/DOGM128-PCB.jpg](ps/DOGM128/DOGM128-PCB.jpg) ![ps/DOGM128/DOGM128_Action.jpg](ps/DOGM128/DOGM128_Action.jpg)

@@ -7,7 +7,7 @@ Pin 12 (MISO) of the Arduino board must not be used. Additionally the Dogm-graph
 
 The potentiometer at analog input pin 0 is required for the Breakorino example game.
 
-![http://wiki.dogm128.googlecode.com/hg/dogm_block.jpg](http://wiki.dogm128.googlecode.com/hg/dogm_block.jpg)
+![dogm_block.jpg](dogm_block.jpg)
 
 # 3.3 Volt Single Supply
 
@@ -22,7 +22,7 @@ The schematic uses 47 ohm resitors for the backlight. The actual value depends o
 
 In the following schematic all supply current is provided by the Arduino board:
 
-![http://wiki.dogm128.googlecode.com/hg/dogm128_arduino_sch.jpg](http://wiki.dogm128.googlecode.com/hg/dogm128_arduino_sch.jpg)
+![dogm128_arduino_sch.jpg](dogm128_arduino_sch.jpg)
 
 
 # Links

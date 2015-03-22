@@ -18,7 +18,7 @@ A surprisingly high amount of time was spent on the design of the board and
 the chess pieces. The big challenge has been the monochrome display with only 64x64 pixel size for the board. Please let me know if there is any better idea
 for the design.
 
-![http://wiki.dogm128.googlecode.com/hg/chess/chess_pieces.jpg](http://wiki.dogm128.googlecode.com/hg/chess/chess_pieces.jpg)
+![chess/chess_pieces.jpg](chess/chess_pieces.jpg)
 
 
 ## Game Rules
@@ -43,11 +43,11 @@ The game engine is very simple:
   * Some "undo" is possible
 
 ## Little Rook Chess with the DOGM128 Shield
-![http://wiki.dogm128.googlecode.com/hg/chess/dogm128_shield_chess_640.jpg](http://wiki.dogm128.googlecode.com/hg/chess/dogm128_shield_chess_640.jpg)
+![chess/dogm128_shield_chess_640.jpg](chess/dogm128_shield_chess_640.jpg)
 
 ## Little Rook Chess with the DOGS102 Shield
 
-![http://wiki.dogm128.googlecode.com/hg/chess/dogs102_shield_chess_512.jpg](http://wiki.dogm128.googlecode.com/hg/chess/dogs102_shield_chess_512.jpg)
+![chess/dogs102_shield_chess_512.jpg](chess/dogs102_shield_chess_512.jpg)
 
 # Links
 

@@ -5,7 +5,7 @@
 
 ## Top View
 
-![http://wiki.dogm128.googlecode.com/hg/dogs102/LCD_full.jpg](http://wiki.dogm128.googlecode.com/hg/dogs102/LCD_full.jpg)
+![dogs102/LCD_full.jpg](dogs102/LCD_full.jpg)
 
 ## Schematic
 
