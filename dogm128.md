@@ -1,7 +1,7 @@
 This is the toplevel Wiki page of the C/C++ library for DOGM128, DOGM132, DOGS102 and DOGXL160 Graphics Modules from [ELECTRONIC ASSEMBLY](http://www.lcd-module.de/).
 
 Library Related Wiki Pages
-  * [Installation of the Library](install.md)
+  * [Installation of the Library](install)
   * [C++ Reference Manual (Arduino Environment)](cpp.md)
   * [C Reference Manual (All platforms)](cref.md)
   * [How to add more fonts...](fonts.md)
