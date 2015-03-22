@@ -16,8 +16,6 @@ The level translation (5 volt to 3.3 volt) is done by the HC4050 integrated circ
 
 The schematic uses 47 ohm resitors for the backlight. The actual value depends on the type of the backlight.
 
-![http://wiki.dogm128.googlecode.com/hg/dogm_sch_100.jpg](http://wiki.dogm128.googlecode.com/hg/dogm_sch_100.jpg)
-
 ![dogm_sch_100.jpg](dogm_sch_100.jpg)
 
 # 3.3 Volt Supply with 5 Volt for the Background LED
