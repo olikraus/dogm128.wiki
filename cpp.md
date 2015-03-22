@@ -99,7 +99,7 @@ void Dogm::clrHLine(uint8_t x1, uint8_t x2, uint8_t y)
     * `x1`: Left end of the line
     * `x2`: Right end of the line
     * `y`: Row
-  * See also: [clrVLine](cpp#clrVLine.md), [setHLine](cpp#setHLine.md), [xorHLine](cpp#xorHLine.md)
+  * See also: [clrVLine](cpp#clrVLine.md), [setHLine](cpp#setHLine.md), [xorHLine](cpp#xorHLine)
 
 ## clrPixel
 > Clear a single pixel.
