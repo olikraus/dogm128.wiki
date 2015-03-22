@@ -2,10 +2,10 @@
 # Concept
 ## Naming Convention
 All functions start with a verb:
-  * **set**: Set the value of an additional parameter or set pixel values to logical one. For the DOGXL160 display, the value assigned by the procedure [setPixelValue](cpp#setPixelValue.md) will be used.
+  * **set**: Set the value of an additional parameter or set pixel values to logical one. For the DOGXL160 display, the value assigned by the procedure [setPixelValue](cpp#setpixelvalue) will be used.
   * **clr**: Clear pixels (set pixel values to logical zero).
   * **xor**: Flip pixel value from logical one to zero or zero to one.
-  * **draw**: Set pixel values to logical one, but use additional parameters (e.g. [setSize](cpp#setSize.md)).
+  * **draw**: Set pixel values to logical one, but use additional parameters (e.g. [setSize](cpp#setsize)).
 ## Display Orientation
 The origin `(0,0)` is at the lower left corner. The pixel at the upper right corner has
 the coordinates `(63,127)`.
@@ -25,12 +25,12 @@ be inside a while loop:
 ```
 In order to minimize the RAM usage, the graphic is splited into smaller parts. The same
 picture is created several times, but different parts are transfered to the graphics
-module. As soon as all parts are transfered, [next](cpp#next.md) will return false and
+module. As soon as all parts are transfered, [next](cpp#next) will return false and
 the while loop will terminate.
 
 Rules:
-  * Use the [start](cpp#start.md) function call at the beginning of the picture loop.
-  * Loop while [next](cpp#next.md) returns true.
+  * Use the [start](cpp#start) function call at the beginning of the picture loop.
+  * Loop while [next](cpp#next) returns true.
   * Build exactly the same graphics within the body of the loop.
 
 The following example violates the third point and will not work. `i` is incremented
@@ -99,7 +99,7 @@ void Dogm::clrHLine(uint8_t x1, uint8_t x2, uint8_t y)
     * `x1`: Left end of the line
     * `x2`: Right end of the line
     * `y`: Row
-  * See also: [clrVLine](cpp#clrVLine.md), [setHLine](cpp#setHLine.md), [xorHLine](cpp#xorHLine)
+  * See also: [clrVLine](cpp#clrvline), [setHLine](cpp#sethline), [xorHLine](cpp#xorHLine)
 
 ## clrPixel
 > Clear a single pixel.
@@ -109,7 +109,7 @@ void Dogm::clrPixel(uint8_t x, uint8_t y)
 ```
   * Arguments
     * `x,y`: Position of the pixel.
-  * See also: [setPixel](cpp#setPixel.md)
+  * See also: [setPixel](cpp#setpixel)
 
 ## clrVLine
 > Clear all pixel along the vertical line from `(x,y1)` to `(x,y2)`. Condition: `y1<=y2`.
@@ -121,11 +121,11 @@ void Dogm::clrVLine(uint8_t x, uint8_t y1, uint8_t y2)
     * `x`: Column
     * `y1`: Lower end of the vertical line
     * `y2`: Upper end of the vertical line
-  * See also: [clrBox](cpp#clrBox.md)
+  * See also: [clrBox](cpp#clrbox)
 
 ## Dogm
 > The C++ constructor of the library. The only argument is the pin number of the
-> adress pin (see [hardware](hardware.md) page).
+> adress pin (see [hardware](hardware) page).
   * Prototype
 ```
 void Dogm::Dogm(uint8_t pin_a0)
@@ -138,7 +138,7 @@ void Dogm::Dogm(uint8_t pin_a0, uint8_t pin_cs)
   * Note 2: The pin\_cs argument is available with version 1.07 and above of the lib.
 
 ## drawArc
-> Draw an arc or circle with radius r. Use [setSize](cpp#setSize.md) to define the size
+> Draw an arc or circle with radius r. Use [setSize](cpp#setsize) to define the size
 > of the line. A circle is drawn if `w0` is equal to `w1` else an arc is created.
 > `w0` and `w1` can have values from 0 to 255, which has been mapped to degree from 0 to
 > 2\*Pi. This means that the value `w0 = 128` corresponds to Pi.
@@ -155,12 +155,12 @@ void Dogm::drawArc(uint8_t mx, uint8_t my, uint8_t r, uint8_t w0, uint8_t w1)
     * `r`: The radius of the arc or circle.
     * `w0`: Start angle.
     * `w1`: End angle.
-  * See also: [setSize](cpp#setSize.md)
+  * See also: [setSize](cpp#setsize)
 
 ## drawChar
 > Draw a single character. Currently only codes from 32 to 127 are supported. Set
-> a font and the xy coordinates of the character ([setFont](cpp#setFont.md) and
-> [setXY](cpp#setXY.md)).
+> a font and the xy coordinates of the character ([setFont](cpp#setfont) and
+> [setXY](cpp#setxy)).
 
 > There is no need to use this function: Dogm is derived from the Arduino Print class
 > so the prefered character draw function should be `print`. `print` is much
@@ -172,11 +172,11 @@ void Dogm::drawChar(uint8_t c)
 ```
   * Arguments
     * `c`: Character code from 32 to 127.
-  * See also: [setFont](cpp#setFont.md), [setXY](cpp#setXY.md), [setRot](cpp#setRot.md)
-  * Example: See [setFont](cpp#setFont.md)
+  * See also: [setFont](cpp#setfont), [setXY](cpp#setxy), [setRot](cpp#setrot)
+  * Example: See [setFont](cpp#setfont)
 
 ## drawLine
-> Draw a line. Use [setSize](cpp#setSize.md) to define the size
+> Draw a line. Use [setSize](cpp#setsize) to define the size
 > of the line. Note: There are no restrictions on the relation between `x1` and `x2`
 > or `y1` and `y2`.
   * Prototype
@@ -186,23 +186,23 @@ void Dogm::drawLine(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)
   * Arguments
     * `x1,y1`: First point of the line
     * `x2,y2`: Second point of the line
-  * See also: [setSize](cpp#setSize.md)
+  * See also: [setSize](cpp#setsize)
 
 ## drawPoint
-> Draw a single point. Use [setSize](cpp#setSize.md) to define the size of the point.
+> Draw a single point. Use [setSize](cpp#setsize) to define the size of the point.
   * Prototype
 ```
 void Dogm::drawPoint(uint8_t x, uint8_t y)
 ```
   * Arguments
     * `x,y`: Position of the point.
-  * See also: [setSize](cpp#setSize.md)
+  * See also: [setSize](cpp#setsize)
 
 ## drawStr
 > Draw a string. Currently only codes from 32 to 127 are supported. Set
 > a font and the xy coordinates of the lower left corner
-> of the string ([setFont](cpp#setFont.md) and
-> [setXY](cpp#setXY.md)).
+> of the string ([setFont](cpp#setfont) and
+> [setXY](cpp#setxy)).
 
 > There is no need to use this function: Dogm is derived from the Arduino Print class
 > so the prefered character draw function should be `print`. `print` is much
@@ -214,7 +214,7 @@ void Dogm::drawStr(const char *s)
 ```
   * Arguments
     * `s`: Pointer to a string.
-  * See also: [setFont](cpp#setFont.md), [setXY](cpp#setXY.md), [setRot](cpp#setRot.md)
+  * See also: [setFont](cpp#setfont), [setXY](cpp#setxy), [setRot](cpp#setrot)
   * Example:
 ```
 void loop() {
@@ -227,7 +227,7 @@ void loop() {
   delay(100);
 }
 ```
-  * See also: [print](cpp#print.md)
+  * See also: [print](cpp#print)
 
 
 ## getStrWidth
@@ -239,17 +239,17 @@ void uint8_t Dogm::getStrWidth(const char *s)
 ```
   * Arguments
     * `s`: Pointer to a string.
-  * See also: [setFont](cpp#setFont.md)
+  * See also: [setFont](cpp#setfont)
   * Example: See Fonts.pde
 
 ## next
-> The `next` function is part of the [picture loop](cpp#Picture_Loop.md). It will return
+> The `next` function is part of the [picture loop](cpp#picture_loop). It will return
 > true as long as additional loops are required.
   * Prototype
 ```
 uint8_t Dogm::next(void) 
 ```
-  * See also: [start](cpp#start.md), [picture loop](cpp#Picture_Loop.md)
+  * See also: [start](cpp#start), [picture loop](cpp#picture_loop)
 ## print
 > > The `Dogm` class is derived from the `Print` class of the Arduino environment.
 > > See [Serial Print](http://www.arduino.cc/en/Serial/Print) for a more detailed
@@ -258,14 +258,14 @@ uint8_t Dogm::next(void)
 ```
 void Dogm::print(...)
 ```
-  * See also: [write](cpp#write.md)
+  * See also: [write](cpp#write)
 
 ## setBitmap
 ## setBitmapP
 
 > Draw a bitmap with its upper left corner at position `(x,y)`. A bitmap is a sequence
 > of horizontal
-> bitmap lines (see [setHBitmap](cpp#setHBitmap.md)). Each line has `(w+7)/8` bytes.
+> bitmap lines (see [setHBitmap](cpp#sethbitmap)). Each line has `(w+7)/8` bytes.
 > `bitmap` must point to  `((w+7)/8)*h` bytes.
   * Available: v1.01
   * Prototype
@@ -281,7 +281,7 @@ void Dogm::setBitmapP(uint8_t x, uint8_t y, PGM_P bitmap, uint8_t w, uint8_t h)
     * `w`: Width of the bitmap (number of pixels, (w+7)/8 bytes are occupied)
     * `h`: Height of the bitmap
 
-  * See also: [setHBitmap](cpp#setHBitmap.md)
+  * See also: [setHBitmap](cpp#sethbitmap)
   * Example
 ```
   Dogm dogm;
@@ -315,7 +315,7 @@ void Dogm::setBox(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)
   * Arguments
     * `x1,y1`: Lower left edge
     * `x2,y2`: Upper right edge
-  * See also: [clrBox](cpp#clrBox.md), [setVLine](cpp#setVLine.md), [xorBox](cpp#xorBox.md)
+  * See also: [clrBox](cpp#clrbox), [setVLine](cpp#setvline), [xorBox](cpp#xorbox)
 
 
 ## setContrast
@@ -328,7 +328,7 @@ void Dogm::setContrast(uint8_t val)
 ```
   * Arguments
     * `val`: Contrast value between 0 and 63.
-  * See also: [setInvertPixelMode](cpp#setInvertPixelMode.md)
+  * See also: [setInvertPixelMode](cpp#setinvertpixelmode)
 
 ## setFont
 > Select a font for later use by the character drawing functions. Predefined fonts are `font_4x6`,
@@ -340,7 +340,7 @@ void Dogm::void setFont(PGM_P font)
 ```
   * Arguments
     * `font`: A pointer to the font data (generated by bdf2dogm)
-  * See also: [drawChar](cpp#drawChar.md)
+  * See also: [drawChar](cpp#drawchar)
   * Example
 ```
   Dogm dogm;
@@ -371,7 +371,7 @@ void Dogm::setHBitmapP(uint8_t x, uint8_t y, PGM_P bitmap, uint8_t w)
     * `x,y`: Position of the left end of the horizontal bitmap line.
     * `bitmap`: Pointer to the bitmap line
     * `w`: Number of pixels in the bitmap line
-  * See also: [setBitmap](cpp#setBitmap.md)
+  * See also: [setBitmap](cpp#setbitmap)
   * Example
 ```
   Dogm dogm;
@@ -406,7 +406,7 @@ void Dogm::setHLine(uint8_t x1, uint8_t x2, uint8_t y)
     * `x1`: Left end of the line
     * `x2`: Right end of the line
     * `y`: Row
-  * See also: [setVLine](cpp#setVLine.md), [clrHLine](cpp#clrHLine.md), [xorHLine](cpp#xorHLine.md)
+  * See also: [setVLine](cpp#setvline), [clrHLine](cpp#clrhline), [xorHLine](cpp#xorhline)
 
 ## setInvertPixelMode
 > Inverts the display. This function can be used outside the picture
@@ -418,7 +418,7 @@ void Dogm::setInvertPixelMode(uint8_t val)
 ```
   * Arguments
     * `val`: 0 (normal mode) or 1 (inverted display).
-  * See also: [setContrast](cpp#setContrast.md)
+  * See also: [setContrast](cpp#setcontrast)
 
 ## setPixel
 > Set a single pixel.
@@ -428,7 +428,7 @@ void Dogm::setPixel(uint8_t x, uint8_t y)
 ```
   * Arguments
     * `x,y`: Position of the pixel.
-  * See also: [clrPixel](cpp#clrPixel.md)
+  * See also: [clrPixel](cpp#clrpixel)
 
 ## setPixelValue
 > Set the pixel value for the DOGXL160 display. Supported values are 0 (no pixel), 1 (light gray), 2 (dark gray) and 3 (black). All `set` procedures are affected by this setting.
@@ -439,7 +439,7 @@ void Dogm::setPixelValue(uint8_t val)
 ```
   * Arguments
     * `val`: Pixel value.
-  * See also: [setPixel](cpp#setPixel.md)
+  * See also: [setPixel](cpp#setpixel)
 
 
 
@@ -453,7 +453,7 @@ void Dogm::setRot(uint8_t rotation)
 ```
   * Arguments
     * `rotation`: Values 0, 1, 2 and 3 will rotate the output by 0, 90, 180 and 270 degree.
-  * See also: [drawStr](cpp#drawStr.md) [drawChar](cpp#drawChar.md)
+  * See also: [drawStr](cpp#drawstr) [drawChar](cpp#drawchar)
 
 ## setSize
 > Select a size for the drawing functions.
@@ -463,7 +463,7 @@ void Dogm::setRot(uint8_t rotation)
 ```
   * Arguments
     * `s`: 0 (1 pixel size) or 1 (three pixel size)
-  * See also: [drawArc](cpp#drawArc.md), [drawLine](cpp#drawLine.md), [drawPoint](cpp#drawPoint.md)
+  * See also: [drawArc](cpp#drawarc), [drawLine](cpp#drawline), [drawPoint](cpp#drawpoint)
 
 ## setVLine
 > Set all pixel along the vertical line from `(x,y1)` to `(x,y2)`. Condition: `y1<=y2`.
@@ -475,7 +475,7 @@ void Dogm::setVLine(uint8_t x, uint8_t y1, uint8_t y2)
     * `x`: Column
     * `y1`: Lower end of the vertical line
     * `y2`: Upper end of the vertical line
-  * See also: [clrVLine](cpp#clrVLine.md), [setBox](cpp#setBox.md)
+  * See also: [clrVLine](cpp#clrvline), [setBox](cpp#setbox)
 
 ## setXY
 > Set a pixel position. Currently this is only used by the character drawing functions.
@@ -486,15 +486,15 @@ void Dogm::setVLine(uint8_t x, uint8_t y1, uint8_t y2)
 ```
   * Arguments
     * `x,y`: Assigns a pixel position for some graphic functions
-  * See also: [drawChar](cpp#drawChar.md)
-  * Example: See [setFont](cpp#setFont.md)
+  * See also: [drawChar](cpp#drawchar)
+  * Example: See [setFont](cpp#setfont)
 
 ## write
 > A virtual function from the `Print` base class. Use the function `print` from
 > the baseclass to write
 > something to the display.
 
-  * See also: [print](cpp#print.md)
+  * See also: [print](cpp#print)
 
 ## xorBox
 > Flip all pixel within and including the provided boundaries. `(x1,y1)` is the
@@ -507,7 +507,7 @@ void Dogm::xorBox(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)
   * Arguments
     * `x1,y1`: Lower left edge
     * `x2,y2`: Upper right edge
-  * See also: [setBox](cpp#setBox.md), [xorVLine](cpp#xorVLine.md)
+  * See also: [setBox](cpp#setbox), [xorVLine](cpp#xorvline)
 
 ## xorHLine
 > Flip pixel along the horizontal line from `(x1,y)` to `(x2,y)`. Condition: `x1<=x2`.
@@ -520,7 +520,7 @@ void Dogm::xorHLine(uint8_t x1, uint8_t x2, uint8_t y)
     * `x1`: Left end of the line
     * `x2`: Right end of the line
     * `y`: Row
-  * See also: [xorVLine](cpp#xorVLine.md), [setHLine](cpp#setHLine.md), [clrHLine](cpp#clrHLine.md)
+  * See also: [xorVLine](cpp#xorvline), [setHLine](cpp#sethline), [clrHLine](cpp#clrhline)
 
 
 ## xorPixel
@@ -531,7 +531,7 @@ void Dogm::xorPixel(uint8_t x, uint8_t y)
 ```
   * Arguments
     * `x,y`: Position of the pixel.
-  * See also: [setPixel](cpp#setPixel.md) [clrPixel](cpp#clrPixel.md)
+  * See also: [setPixel](cpp#setpixel) [clrPixel](cpp#clrpixel)
 
 ## xorVLine
 > Flip all pixel along the vertical line from `(x,y1)` to `(x,y2)`. Condition: `y1<=y2`.
@@ -543,4 +543,4 @@ void Dogm::xorVLine(uint8_t x, uint8_t y1, uint8_t y2)
     * `x`: Column
     * `y1`: Lower end of the vertical line
     * `y2`: Upper end of the vertical line
-  * See also: [setVLine](cpp#setVLine.md), [xorBox](cpp#xorBox.md)
+  * See also: [setVLine](cpp#setvline), [xorBox](cpp#xorbox)
