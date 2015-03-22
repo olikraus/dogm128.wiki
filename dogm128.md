@@ -2,7 +2,7 @@ This is the toplevel Wiki page of the C/C++ library for DOGM128, DOGM132, DOGS10
 
 Library Related Wiki Pages
   * [Installation of the Library](install)
-  * [C++ Reference Manual (Arduino Environment)](cpp.md)
+  * [C++ Reference Manual (Arduino Environment)](cpp)
   * [C Reference Manual (All platforms)](cref.md)
   * [How to add more fonts...](fonts.md)
   * [License](License.md)
