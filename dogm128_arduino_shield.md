@@ -14,6 +14,7 @@ The value of resistor **`R2`** depends on your LED background lighting. Please c
 All electronic parts are delivered in Germany by **Reichelt Elektronik**, **Conrad Electronic** and **Elektronikladen Detmold**.
 ### Bill of material
 **Reichelt Elektronik**
+
 | **Quantity** | **Partnumber** | **Description** |
 |:-------------|:---------------|:----------------|
 | 1            | EA DOGM128?-6  | EA DOGM Display (? = depends on colour) |
@@ -28,11 +29,13 @@ All electronic parts are delivered in Germany by **Reichelt Elektronik**, **Conr
 | 1            | 962-20 10K     | Potentiometer 10K |
 
 **Conrad Electronic**
+
 | **Quantity** | **Partnumber** | **Description** |
 |:-------------|:---------------|:----------------|
 | 2            | 741401         |  Female Connector, Single Row, 20-Pin, 2,54mm Spacing |
 
 **Elektronikladen Mikrocomputer GmbH, Detmold**
+
 | **Quantity** | **Partnumber** | **Description** |
 |:-------------|:---------------|:----------------|
 | 1            | SFE10007       | Arduino Stackable Header Kit (Sparkfun: PRT-10007) |
