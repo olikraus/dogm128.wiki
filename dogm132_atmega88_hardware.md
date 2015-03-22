@@ -15,8 +15,8 @@ and `R2` are valid for the red backlight.
 
 # Links
 
-  * [Install and setup instructions for the ATMEGA88](install.md)
-  * [Wiki Toplevel Page](dogm128.md)
-  * [Wiki Hardware Overview](hardware.md)
+  * [Install and setup instructions for the ATMEGA88](install)
+  * [Wiki Toplevel Page](dogm128)
+  * [Wiki Hardware Overview](hardware)
   * [Project Home](http://code.google.com/p/dogm128/)
   * [Browse Source](http://code.google.com/p/dogm128/source/browse/)

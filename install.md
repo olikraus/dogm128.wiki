@@ -11,7 +11,7 @@ This library has been tested with the Arduino-0022 IDE.
   1. unzip dogm128\_vX.XX.zip
   1. cd <arduino-0021 path>/libraries/Dogm/utility/
   1. edit file dogm128.h and uncomment your display hardware (DOGM128, DOGS102, DOGM132 or DOGXL160)
-  1. Optional: Edit file dogm128.h and uncomment DOG\_REVERSE (change top/bottom view) and/or DOG\_DOUBLE\_MEMORY (see [Configuration](install#Configuration.md))
+  1. Optional: Edit file dogm128.h and uncomment DOG\_REVERSE (change top/bottom view) and/or DOG\_DOUBLE\_MEMORY (see [Configuration](install#configuration))
   1. (re)start the Arduino IDE
   1. Dogm128 examples are available under `File > Examples > Dogm`
 
@@ -30,7 +30,7 @@ Note: Breakorino has not been ported to DOGM132
     * Programmer Hardware for Atmel ISP interface (See http://www.atmel.com/products/avr/ or http://en.wikipedia.org/wiki/Atmel_AVR)
   1. Download latest version of dogm128\_avr\_vX.XX.zip
   1. Extract zip file and change directory to graphics test example
-  1. Change the `Makefile` according to your hardware (See also the [ATTINY schematic](dogm132_attiny84_hardware.md) or [ATMEGA schematic](dogm132_atmega88_hardware.md) and the information according configuration below)
+  1. Change the `Makefile` according to your hardware (See also the [ATTINY schematic](dogm132_attiny84_hardware) or [ATMEGA schematic](dogm132_atmega88_hardware) and the information according configuration below)
     * `MCU:=attiny84`
     * `MCU:=atmega88`
 > > > Add the name of the target device. Valid names are reported with the avr-gcc -dumpspec  command. MCU names (devices) are also listed here: http://www.nongnu.org/avr-libc/user-manual/index.html
@@ -152,6 +152,6 @@ In many cases the functionality of the pin requires, that the pin is bound to a 
 
 # Links
 
-  * [Wiki Hardware Overview](hardware.md)
-  * [Dogm128 Wiki](dogm128.md)
+  * [Wiki Hardware Overview](hardware)
+  * [Dogm128 Wiki](dogm128)
   * [Arduino Library Tutorial](http://arduino.cc/en/Hacking/LibraryTutorial)

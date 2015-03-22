@@ -8,7 +8,7 @@ The current init sequence for the DOGS102 graphics module assumes a hardware con
 
 # Links
 
-  * [Wiki Toplevel Page](dogm128.md)
-  * [Wiki Hardware Overview](hardware.md)
+  * [Wiki Toplevel Page](dogm128)
+  * [Wiki Hardware Overview](hardware)
   * [Project Home](http://code.google.com/p/dogm128/)
   * [Browse Source](http://code.google.com/p/dogm128/source/browse/)

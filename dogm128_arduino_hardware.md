@@ -27,7 +27,7 @@ In the following schematic all supply current is provided by the Arduino board:
 
 # Links
 
-  * [Wiki Toplevel Page](dogm128.md)
-  * [Wiki Hardware Overview](hardware.md)
+  * [Wiki Toplevel Page](dogm128)
+  * [Wiki Hardware Overview](hardware)
   * [Project Home](http://code.google.com/p/dogm128/)
   * [Browse Source](http://code.google.com/p/dogm128/source/browse/)

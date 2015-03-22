@@ -51,6 +51,6 @@ The game engine is very simple:
 
 # Links
 
-  * [Wiki](dogm128.md)
+  * [Wiki](dogm128)
   * [Project Home](http://code.google.com/p/dogm128/)
   * [Browse Source](http://code.google.com/p/dogm128/source/browse/)

@@ -4,7 +4,7 @@
 
 All functions are prefixed with `dog` and continue with a verb:
   * `dog_Set`: Set the value of an additional parameter or set pixel values to logical one.
-For the DOGXL160 display, the value assigned by the procedure [dog\_SetPixelValue](cref#dog_SetPixelValue.md) will be used.
+For the DOGXL160 display, the value assigned by the procedure [dog\_SetPixelValue](cref#dog_setpixelvalue) will be used.
   * `dog_Clr`: Clear pixels (set pixel values to logical zero).
   * `dog_Xor`: Flip pixel value from logical one to zero or zero to one.
   * `dog_Draw`: Set pixel values to logical one, but use additional parameters.
@@ -27,12 +27,12 @@ be inside a while loop:
 ```
 In order to minimize the RAM usage, the graphic is splited into smaller parts. The same
 picture is created several times, but different parts are transfered to the graphics
-module. As soon as all parts are transfered, [dog\_NextPage](cref#dog_NextPage.md) will return false and
+module. As soon as all parts are transfered, [dog\_NextPage](cref#dog_nextpage) will return false and
 the while loop will terminate.
 
 Rules:
-  * Use the [dog\_StartPage](cref#dog_StartPage.md) function call at the beginning of the picture loop.
-  * Loop while [dog\_NextPage](cref#dog_NextPage.md) returns true.
+  * Use the [dog\_StartPage](cref#dog_startpage) function call at the beginning of the picture loop.
+  * Loop while [dog\_NextPage](cref#dog_nextpage) returns true.
   * Build exactly the same graphics within the body of the loop.
 
 The following example violates the third point and will not work. `i` is incremented
@@ -87,7 +87,7 @@ void dog_ClrBox(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)
   * Arguments
     * `x1,y1`: Lower left edge
     * `x2,y2`: Upper right edge
-  * See also: [dog\_ClrVLine](cref#dog_ClrVLine.md), [dog\_SetBox](cref#dog_SetBox.md), [dog\_XorBox](cref#dog_XorBox.md)
+  * See also: [dog\_ClrVLine](cref#dog_clrvline), [dog\_SetBox](cref#dog_setbox), [dog\_XorBox](cref#dog_xorbox)
 
 ## `dog_ClrHLine`
 > Clear all pixel along the horizontal line from `(x1,y)` to `(x2,y)`. Condition: `x1<=x2`.
@@ -100,7 +100,7 @@ void dog_ClrHLine(uint8_t x1, uint8_t x2, uint8_t y)
     * `x1`: Left end of the line
     * `x2`: Right end of the line
     * `y`: Row
-  * See also: [dog\_ClrVLine](cref#dog_ClrVLine.md), [dog\_SetHLine](cref#dog_SetHLine.md), [dog\_XorHLine](cref#dog_XorHLine.md)
+  * See also: [dog\_ClrVLine](cref#dog_clrvline), [dog\_SetHLine](cref#dog_sethline), [dog\_XorHLine](cref#dog_xorhline)
 
 ## `dog_ClrPixel`
 > Clear a single pixel.
@@ -110,7 +110,7 @@ void dog_ClrPixel(uint8_t x, uint8_t y)
 ```
   * Arguments
     * `x,y`: Position of the pixel.
-  * See also: [dog\_SetPixel](cref#dog_SetPixel.md)
+  * See also: [dog\_SetPixel](cref#dog_setpixel)
 
 ## `dog_ClrVLine`
 > Clear all pixel along the vertical line from `(x,y1)` to `(x,y2)`. Condition: `y1<=y2`.
@@ -122,7 +122,7 @@ void dog_ClrVLine(uint8_t x, uint8_t y1, uint8_t y2)
     * `x`: Column
     * `y1`: Lower end of the vertical line
     * `y2`: Upper end of the vertical line
-  * See also: [dog\_ClrHLine](cref#dog_ClrHLine.md), [dog\_ClrBox](cref#dog_ClrBox.md)
+  * See also: [dog\_ClrHLine](cref#dog_clrhline), [dog\_ClrBox](cref#dog_clrbox)
 
 ## `dog_Delay`
 > Wait for the specified number of milliseconds. Interrupts might extend this period.
@@ -154,7 +154,7 @@ void dog_DrawArc(uint8_t mx, uint8_t my, uint8_t r, uint8_t w0, uint8_t w1, uint
     * `w0`: Start angle.
     * `w1`: End angle.
     * `size`: 0 (1 pixel size) or 1 (three pixel size)
-  * See also: [dog\_DrawLine](cref#dog_DrawLine.md)
+  * See also: [dog\_DrawLine](cref#dog_drawline)
 
 ## `dog_DrawChar` `dog_DrawRChar`
 > Draw a single character. Currently only codes from 32 to 127 are supported.
@@ -171,7 +171,7 @@ uint8_t dog_DrawRChar(uint8_t x, uint8_t y, uint8_t r, DOG_PGM_P font, unsigned 
     * `font`: A predefined font: font\_4x6, font\_5x7, font\_5x8, font\_6x9, font\_6x10, font\_6x12, font\_6x13, font\_7x13, font\_7x14, font\_8x13, font\_8x16, font\_9x15, font\_9x18
     * `code`: Character code from 32 to 127.
   * Result: Width (pixels) of the character.
-  * See also: [dog\_DrawStr](cref#dog_DrawStr.md)
+  * See also: [dog\_DrawStr](cref#dog_drawstr)
 
 ## `dog_DrawLine`
 > Draw a line. Note: There are no restrictions on the relation between `x1` and `x2`
@@ -184,7 +184,7 @@ void dog_DrawLine(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2, uint8_t size)
     * `x1,y1`: First point of the line
     * `x2,y2`: Second point of the line
     * `size`: 0 (1 pixel size) or 1 (three pixel size)
-  * See also: [dog\_DrawPoint](cref#dog_DrawPoint.md)
+  * See also: [dog\_DrawPoint](cref#dog_drawpoint)
 
 ## `dog_DrawPoint`
 > Draw a single point.
@@ -195,7 +195,7 @@ void dog_DrawPoint(uint8_t x, uint8_t y, uint8_t size)
   * Arguments
     * `x,y`: Position of the point.
     * `size`: 0 (1 pixel size) or 1 (three pixel size)
-  * See also: [dog\_DrawLine](cref#dog_DrawLine.md)
+  * See also: [dog\_DrawLine](cref#dog_drawline)
 
 ## `dog_DrawStr` `dog_DrawRStr`
 > Draw a string. Currently only codes from 32 to 127 are supported.
@@ -212,7 +212,7 @@ uint8_t dog_DrawRStr(uint8_t x, uint8_t y, uint8_t r, DOG_PGM_P font, const char
     * `font`: A predefined font: font\_4x6, font\_5x7, font\_5x8, font\_6x9, font\_6x10, font\_6x12, font\_6x13, font\_7x13, font\_7x14, font\_8x13, font\_8x16, font\_9x15, font\_9x18
     * `s`: Pointer to a string.
   * Result: Width (pixels) of the string.
-  * See also: [dog\_DrawChar](cref#dog_DrawChar.md)
+  * See also: [dog\_DrawChar](cref#dog_drawchar)
   * Example:
 ```
 void main(voidd) {
@@ -240,7 +240,7 @@ uint8_t dog_DrawRStrP(uint8_t x, uint8_t y, uint8_t r, DOG_PGM_P font, const cha
     * `font`: A predefined font: font\_4x6, font\_5x7, font\_5x8, font\_6x9, font\_6x10, font\_6x12, font\_6x13, font\_7x13, font\_7x14, font\_8x13, font\_8x16, font\_9x15, font\_9x18
     * `s`: Pointer to a string.
   * Result: Width (pixels) of the string.
-  * See also: [dog\_DrawChar](cref#dog_DrawChar.md)
+  * See also: [dog\_DrawChar](cref#dog_drawchar)
   * Example:
 ```
 void main(voidd) {
@@ -270,13 +270,13 @@ uint8_t dog_GetStrWidth(DOG_PGM_P font, DOG_PSTR_P s)
   * Arguments
     * `font`: A predefined font: font\_4x6, font\_5x7, font\_5x8, font\_6x9, font\_6x10, font\_6x12, font\_6x13, font\_7x13, font\_7x14, font\_8x13, font\_8x16, font\_9x15, font\_9x18
     * `s`: Pointer to a string.
-  * See also: [dog\_DrawStr](cref#dog_DrawStr.md), [dog\_DrawStrP](cref#dog_DrawStrP.md)
+  * See also: [dog\_DrawStr](cref#dog_drawstr), [dog\_DrawStrP](cref#dog_drawstrp)
 
 ## `dog_Init`
 > Setup the library. All other function of this library can only be used after
 > a calling this function.
 > For the Arduino Environment the only argument is the pin number of the
-> adress pin (see [hardware](hardware.md) page). For other controllers this argument is ignored.
+> adress pin (see [hardware](hardware) page). For other controllers this argument is ignored.
   * Prototype
 ```
 void dog_Init(unsigned short pin_a0)
@@ -286,18 +286,18 @@ void dog_Init(unsigned short pin_a0)
 
 
 ## `dog_NextPage`
-> The `dog_NextPage` function is part of the [picture loop](cref#Picture_Loop.md). It will return
+> The `dog_NextPage` function is part of the [picture loop](cref#picture_loop). It will return
 > true as long as additional loops are required.
   * Prototype
 ```
 uint8_t dog_next(void) 
 ```
-  * See also: [dog\_StartPage](cref#dog_StartPage.md), [picture loop](cref#Picture_Loop.md)
+  * See also: [dog\_StartPage](cref#dog_startpage), [picture loop](cref#picture_loop)
 
 ## `dog_SetBitmap` `dog_SetBitmapP` `dog_ClrBitmapP`
 > Draw a bitmap with its upper left corner at position `(x,y)`. A bitmap is a sequence
 > of horizontal
-> bitmap lines (see [dog\_SetHBitmap](cref#dog_SetHBitmap.md)). Each line has `(w+7)/8` bytes.
+> bitmap lines (see [dog\_SetHBitmap](cref#dog_sethbitmap)). Each line has `(w+7)/8` bytes.
 > `bitmap` must point to  `((w+7)/8)*h` bytes.
   * Available: v1.01
   * Prototype
@@ -316,7 +316,7 @@ void dog_ClrBitmapP(uint8_t x, uint8_t y, DOG_PGM_P bitmap, uint8_t w, uint8_t h
     * `w`: Width of the bitmap (number of pixels, (w+7)/8 bytes are occupied)
     * `h`: Height of the bitmap
 
-  * See also: [dog\_SetHBitmap](cref#dog_SetHBitmap.md)
+  * See also: [dog\_SetHBitmap](cref#dog_sethbitmap)
   * Example
 ```
   const unsigned char bitmap[2] = { 0xff, 0xff };
@@ -348,7 +348,7 @@ void dog_SetBox(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)
   * Arguments
     * `x1,y1`: Lower left edge
     * `x2,y2`: Upper right edge
-  * See also: [dog\_ClrBox](cref#dog_ClrBox.md), [dog\_SetVLine](cref#dog_SetVLine.md), [dog\_XorBox](cref#dog_XorBox.md)
+  * See also: [dog\_ClrBox](cref#dog_clrbox), [dog\_SetVLine](cref#dog_setvline), [dog\_XorBox](cref#dog_xorbox)
 
 ## `dog_SetContrast`
 > Set the display contrast value (0..63).
@@ -381,7 +381,7 @@ void dog_ClrHBitmapP(uint8_t x, uint8_t y, DOG_PGM_P bitmap, uint8_t w)
     * `x,y`: Position of the left end of the horizontal bitmap line.
     * `bitmap`: Pointer to the bitmap line
     * `w`: Number of pixels in the bitmap line
-  * See also: [dog\_SetBitmap](cref#dog_SetBitmap.md)
+  * See also: [dog\_SetBitmap](cref#dog_setbitmap)
   * Example
 ```
   const unsigned char bitmap[1] = { 0x81 };
@@ -414,7 +414,7 @@ void dog_SetHLine(uint8_t x1, uint8_t x2, uint8_t y)
     * `x1`: Left end of the line
     * `x2`: Right end of the line
     * `y`: Row
-  * See also: [dog\_SetVLine](cref#dog_SetVLine.md), [dog\_ClrHLine](cref#dog_ClrHLine.md), [dog\_XorHLine](cref#dog_XorHLine.md)
+  * See also: [dog\_SetVLine](cref#dog_setvline), [dog\_ClrHLine](cref#dog_clrhline), [dog\_XorHLine](cref#dog_xorhline)
 
 ## `dog_SetInvertPixelMode`
 > Enable or disable the invert pixel mode of the display controller.
@@ -433,7 +433,7 @@ void dog_SetPixel(uint8_t x, uint8_t y)
 ```
   * Arguments
     * `x,y`: Position of the pixel.
-  * See also: [dog\_ClrPixel](cref#dog_ClrPixel.md)
+  * See also: [dog\_ClrPixel](cref#dog_clrpixel)
 
 ## `dog_SetPixelValue`
 > Set the pixel value for the DOGXL160 display. Supported values are 0 (no pixel), 1 (light gray), 2 (dark gray) and 3 (black). All `set` procedures are affected by this setting.
@@ -444,7 +444,7 @@ void dog_SetPixelValue(uint8_t value)
 ```
   * Arguments
     * `val`: Pixel value.
-  * See also: [dog\_SetPixel](cref#dog_SetPixel.md)
+  * See also: [dog\_SetPixel](cref#dog_setpixel)
 
 
 ## `dog_SetVLine`
@@ -457,7 +457,7 @@ void dog_SetVLine(uint8_t x, uint8_t y1, uint8_t y2)
     * `x`: Column
     * `y1`: Lower end of the vertical line
     * `y2`: Upper end of the vertical line
-  * See also: [dog\_ClrVLine](cref#dog_ClrVLine.md), [dog\_SetBox](cref#dog_SetBox.md)
+  * See also: [dog\_ClrVLine](cref#dog_clrvline), [dog\_SetBox](cref#dog_setbox)
 
 ## `dog_XorBox`
 > Flip all pixel within and including the provided boundaries. `(x1,y1)` is the
@@ -470,7 +470,7 @@ void dog_XorBox(uint8_t x1, uint8_t y1, uint8_t x2, uint8_t y2)
   * Arguments
     * `x1,y1`: Lower left edge
     * `x2,y2`: Upper right edge
-  * See also: [dog\_SetBox](cref#dog_setBox.md), [dog\_XorVLine](cref#dog_XorVLine.md)
+  * See also: [dog\_SetBox](cref#dog_setbox), [dog\_XorVLine](cref#dog_xorvline)
 
 ## `dog_XorHLine`
 > Flip pixel along the horizontal line from `(x1,y)` to `(x2,y)`. Condition: `x1<=x2`.
@@ -483,7 +483,7 @@ void dog_XorHLine(uint8_t x1, uint8_t x2, uint8_t y)
     * `x1`: Left end of the line
     * `x2`: Right end of the line
     * `y`: Row
-  * See also: [dog\_XorVLine](cref#dog_XorVLine.md), [dog\_SetHLine](cref#dog_SetHLine.md), [dog\_ClrHLine](cref#dog_ClrHLine.md)
+  * See also: [dog\_XorVLine](cref#dog_xorvline), [dog\_SetHLine](cref#dog_sethline), [dog\_ClrHLine](cref#dog_clrhline)
 
 
 ## `dog_XorPixel`
@@ -494,7 +494,7 @@ void dog_XorPixel(uint8_t x, uint8_t y)
 ```
   * Arguments
     * `x,y`: Position of the pixel.
-  * See also: [dog\_SetPixel](cref#dog_SetPixel.md) [dog\_ClrPixel](cref#dog_ClrPixel.md)
+  * See also: [dog\_SetPixel](cref#dog_setpixel) [dog\_ClrPixel](cref#dog_clrpixel)
 
 ## `dog_XorVLine`
 > Flip all pixel along the vertical line from `(x,y1)` to `(x,y2)`. Condition: `y1<=y2`.
@@ -506,4 +506,4 @@ void dog_XorVLine(uint8_t x, uint8_t y1, uint8_t y2)
     * `x`: Column
     * `y1`: Lower end of the vertical line
     * `y2`: Upper end of the vertical line
-  * See also: [dog\_SetVLine](cref#dog_setVLine.md), [dog\_XorBox](cref#dog_XorBox.md)
+  * See also: [dog\_SetVLine](cref#dog_setvline), [dog\_XorBox](cref#dog_xorbox)

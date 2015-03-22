@@ -5,24 +5,24 @@
 This library has been designed to support the DOGM128 Graphics LCD for the [Arduino](http://www.arduino.cc) Board.
 With version 1.03 DOGS102 and DOGM132 LCDs are also supported:
 
-  * [DOGM128 with Arduino Hardware](dogm128_arduino_hardware.md)
-  * [DOGS102 with Arduino Hardware](dogs102_arduino_hardware.md)
-  * [DOGM132 with Arduino Hardware](dogm132_arduino_hardware.md)
-  * [DOGXL160](dogxl160.md)
+  * [DOGM128 with Arduino Hardware](dogm128_arduino_hardware)
+  * [DOGS102 with Arduino Hardware](dogs102_arduino_hardware)
+  * [DOGM132 with Arduino Hardware](dogm132_arduino_hardware)
+  * [DOGXL160](dogxl160)
 
 Additionally this library has examples for using ATTINY and ATMEGA controllers without Arduino environment:
 
-  * [DOGM132 with ATTINY84 Hardware](dogm132_attiny84_hardware.md) (Version 1.04 and above)
-  * [DOGM132 with ATMEGA88 Hardware](dogm132_atmega88_hardware.md) (Version 1.07 and above)
+  * [DOGM132 with ATTINY84 Hardware](dogm132_attiny84_hardware) (Version 1.04 and above)
+  * [DOGM132 with ATMEGA88 Hardware](dogm132_atmega88_hardware) (Version 1.07 and above)
 
 # Shields
 
 DOG-S and DOG-M shields are available for the Arduino environment:
 
-  * [DOGS102 Shield](dogs102_arduino_shield.md) (Project Wiki), [DOGS102 Shield](http://www.arduino.cc/cgi-bin/yabb2/YaBB.pl?num=1285280487/2) (External Link)
-  * [DOGS102 Shield with SPI Keypad](dogs102_spi_keypad.md) (Project Wiki)
-  * [DOGM128 Shield (Creative Common)](dogm128_arduino_shield.md)
-  * [DOGM132 Shield (Creative Common)](dogm132_arduino_shield.md)
+  * [DOGS102 Shield](dogs102_arduino_shield) (Project Wiki), [DOGS102 Shield](http://www.arduino.cc/cgi-bin/yabb2/YaBB.pl?num=1285280487/2) (External Link)
+  * [DOGS102 Shield with SPI Keypad](dogs102_spi_keypad) (Project Wiki)
+  * [DOGM128 Shield (Creative Common)](dogm128_arduino_shield)
+  * [DOGM132 Shield (Creative Common)](dogm132_arduino_shield)
 
 
 # Hardware and Software Overview
@@ -73,6 +73,6 @@ DOG-S and DOG-M shields are available for the Arduino environment:
 
 # Links
 
-  * [Wiki](dogm128.md)
+  * [Wiki](dogm128)
   * [Project Home](http://code.google.com/p/dogm128/)
   * [Browse Source](http://code.google.com/p/dogm128/source/browse/)

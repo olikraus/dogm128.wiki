@@ -55,6 +55,6 @@ http://schmelle2.de/wp/arduino/shields/dogxl160-shield
 
 # Links
 
-  * [Wiki](dogm128.md)
+  * [Wiki](dogm128)
   * [Project Home](http://code.google.com/p/dogm128/)
   * [Browse Source](http://code.google.com/p/dogm128/source/browse/)

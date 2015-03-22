@@ -4,7 +4,7 @@
 
 The SPI interface is implemented in the file `dogmspi.c`. This file can
 be replaced with any other file as long as the six functions below are implemented.
-See the template file [below](spiapi#Template.md) or [here](http://code.google.com/p/dogm128/source/browse/tools/spi_interface/dogmspi.c).
+See the template file [below](spiapi#template) or [here](http://code.google.com/p/dogm128/source/browse/tools/spi_interface/dogmspi.c).
 
 # Functions
 

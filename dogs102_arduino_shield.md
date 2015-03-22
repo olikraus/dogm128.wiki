@@ -319,7 +319,7 @@ void loop() {
 
 # Links
 
-  * [Wiki Toplevel Page](dogm128.md)
-  * [Wiki Hardware Overview](hardware.md)
+  * [Wiki Toplevel Page](dogm128)
+  * [Wiki Hardware Overview](hardware)
   * [Project Home](http://code.google.com/p/dogm128/)
   * [Browse Source](http://code.google.com/p/dogm128/source/browse/)
